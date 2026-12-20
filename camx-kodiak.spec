@@ -8,13 +8,13 @@
 %global camx_plugin_dir  %{camx_basedir}/camx/%{camx_platform}
 %global camx_hexagon_dsp_dir %{_datadir}/hexagon-dsp/qcm6490/Thundercomm/RB3gen2/dsp/cdsp
 
-%global upstream_tag 261127
+%global upstream_tag 261206
 %global payload_release 1
 %global payload_distro el10
 
 
 Name:           camx-kodiak
-Version:        1.0.62
+Version:        1.0.63
 Release:        1%{?dist}
 Summary:        Qualcomm CamX camera driver libraries for Kodiak (QCM6490)
 License:        LicenseRef-Qualcomm-nologin-binaries-license
@@ -146,6 +146,9 @@ rm -rf %{buildroot}%{_docdir}/camx-kodiak-devel
 %{camx_plugin_dir}/camera/components/*.so
 
 %changelog
+* Sun Dec 20 2026 Qualcomm Camera Team <camx.deb.maintainers@qti.qualcomm.com> - 1.0.63-1
+- Update the Kodiak CamX payload version to 1.0.63.
+
 * Wed Dec 02 2026 Qualcomm Camera Team <camx.deb.maintainers@qti.qualcomm.com> - 1.0.62-1
 - Update the Kodiak CamX payload version to 1.0.62.
 - Migrate Source0 to the Qualcomm Software Center Nexus repository.
